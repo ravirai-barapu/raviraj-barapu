@@ -15,4 +15,5 @@ Director, AI Transformation — leading enterprise AI strategy, multi-cloud arch
 • Cloud Platforms: Microsoft Azure · Amazon Web Services (AWS) · Google Cloud Platform (GCP)
 • AI & Architecture: Generative AI · RAG Systems · Agentic Workflows · LLMOps & Governance
 • Tools & Stack: Python · Git · REST APIs · Cloud-Native Services
+
 Using this space to share reference architectures, multi-cloud AI experiments, and practical engineering patterns.
